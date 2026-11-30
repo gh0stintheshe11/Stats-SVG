@@ -19,8 +19,8 @@
     "prepare": "husky"
   },
   "dependencies": {
-    "@vercel/functions": "^3.11.3",
-    "image-size": "^2.1.0"
+    "@vercel/functions": "^3.11.4",
+    "image-size": "^2.2.0"
   },
   "devDependencies": {
     "husky": "^9.1.7",
